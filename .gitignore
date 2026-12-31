@@ -1,0 +1,10 @@
+build/
+dist/
+extracted_jar/
+bin/
+ACCESOS/
+ITLACRW/
+*.exe
+*.jar
+__pycache__/
+*.pyc
